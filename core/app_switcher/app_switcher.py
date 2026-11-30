@@ -370,12 +370,31 @@ class Actions:
 
     def switcher_focus_app(app: ui.App):
         """Focus application and wait until switch is made (no cycling of active windows)"""
-        app.focus()
+        exe = os.path.basename(app.exe).lower()
+
+        def is_target(app):
+            return app is not None and os.path.basename(app.exe).lower() == exe
+
+        try:
+            app.focus()
+        except Exception as e:
+            print(f"app.focus failed ({e!r}), trying plan B")
+            cand_list = [
+                w for w in ui.windows()
+                if w.title
+                and w.cls != "#32770"
+                and w.rect.width > 200 and w.rect.height > 200
+                and os.path.basename(w.app.exe).lower() == exe
+            ]
+            if not cand_list:
+                raise RuntimeError(f"No focusable window for app: {app.name}")
+            cand_list[0].focus()
+
         t1 = time.perf_counter()
-        while ui.active_app() != app:
+        while not is_target(ui.active_app()):
             if time.perf_counter() - t1 > 1:
                 raise RuntimeError(f"Can't focus app: {app.name}")
-            actions.sleep(0.1)
+            actions.sleep("100ms")
 
     def switcher_focus_last():
         """Focus last window/application"""

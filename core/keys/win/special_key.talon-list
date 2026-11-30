@@ -5,7 +5,7 @@ os: linux
 
 line end: end
 line home: home
-minus: minus
+minus sign: minus
 enter: enter
 page down: pagedown
 pager down: pagedown
