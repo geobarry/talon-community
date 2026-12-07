@@ -2,7 +2,6 @@ list: user.letter
 -
 # for common alternative spoken forms for letters, visit
 # https://talon.wiki/Resource%20Hub/Speech%20Recognition/improving_recognition_accuracy#collected-alternatives-to-the-default-alphabet
-arm: a
 army: a
 blue: b
 cap: c
@@ -12,23 +11,18 @@ fire: f
 gust: g
 harp: h
 ivy: i
-idol: i
 jury: j
 kayak: k
 look: l
 maid: m
-made: m
 near: n
-only: o
-orca: o
-ogre: o
+ochre: o
 poke: p
 quench: q
 rock: r
 silk: s
 trap: t
 urban: u
-urgent: u
 voice: v
 wash: w
 plex: x

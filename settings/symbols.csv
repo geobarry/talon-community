@@ -50,3 +50,107 @@ $,command,dollar
 £,command,pound
 €,both,euro sign
 €,command,euro
+①,both,circled number one
+②,both,circled number two
+③,both,circled number three
+④,both,circled number four
+⑤,both,circled number five
+⑥,both,circled number six
+⑦,both,circled number seven
+⑧,both,circled number eight
+⑨,both,circled number nine
+⑩,both,circled number ten
+⑪,both,circled number eleven
+⑫,both,circled number twelve
+⑬,both,circled number thirteen
+⑭,both,circled number fourteen
+⑮,both,circled number fifteen
+⑯,both,circled number sixteen
+⑰,both,circled number seventeen
+⑱,both,circled number eighteen
+⑲,both,circled number nineteen
+⑳,both,circled number twenty
+㉑,both,circled number twenty one
+㉒,both,circled number twenty two
+㉓,both,circled number twenty three
+㉔,both,circled number twenty four
+㉕,both,circled number twenty five
+㉖,both,circled number twenty six
+㉗,both,circled number twenty seven
+㉘,both,circled number twenty eight
+㉙,both,circled number twenty nine
+㉚,both,circled number thirty
+㉛,both,circled number thirty one
+㉜,both,circled number thirty two
+㉝,both,circled number thirty three
+㉞,both,circled number thirty four
+㉟,both,circled number thirty five
+㊱,both,circled number thirty six
+㊲,both,circled number thirty seven
+㊳,both,circled number thirty eight
+㊴,both,circled number thirty nine
+㊵,both,circled number forty
+㊶,both,circled number forty one
+㊷,both,circled number forty two
+㊸,both,circled number forty three
+㊹,both,circled number forty four
+㊺,both,circled number forty five
+㊻,both,circled number forty six
+㊼,both,circled number forty seven
+㊽,both,circled number forty eight
+㊾,both,circled number forty nine
+Here are the lowercase circled letters (ⓐ-ⓩ) in your format. Since "i" has two codewords (ivy and idol), it gets two lines, one for each.
+
+```
+ⓐ,both,circled letter army
+ⓑ,both,circled letter blue
+ⓒ,both,circled letter cap
+ⓓ,both,circled letter drum
+ⓔ,both,circled letter easy
+ⓕ,both,circled letter fire
+ⓖ,both,circled letter gust
+ⓗ,both,circled letter harp
+ⓘ,both,circled letter ivy
+ⓙ,both,circled letter jury
+ⓚ,both,circled letter kayak
+ⓛ,both,circled letter look
+ⓜ,both,circled letter maid
+ⓝ,both,circled letter near
+ⓞ,both,circled letter ochre
+ⓟ,both,circled letter poke
+ⓠ,both,circled letter quench
+ⓡ,both,circled letter rock
+ⓢ,both,circled letter silk
+ⓣ,both,circled letter trap
+ⓤ,both,circled letter urban
+ⓥ,both,circled letter voice
+ⓦ,both,circled letter wash
+ⓧ,both,circled letter plex
+ⓨ,both,circled letter yank
+ⓩ,both,circled letter zip
+Ⓐ,both,circled capital army
+Ⓑ,both,circled capital blue
+Ⓒ,both,circled capital cap
+Ⓓ,both,circled capital drum
+Ⓔ,both,circled capital easy
+Ⓕ,both,circled capital fire
+Ⓖ,both,circled capital gust
+Ⓗ,both,circled capital harp
+Ⓘ,both,circled capital ivy
+Ⓙ,both,circled capital jury
+Ⓚ,both,circled capital kayak
+Ⓛ,both,circled capital look
+Ⓜ,both,circled capital maid
+Ⓝ,both,circled capital near
+Ⓞ,both,circled capital ochre
+Ⓟ,both,circled capital poke
+Ⓠ,both,circled capital quench
+Ⓡ,both,circled capital rock
+Ⓢ,both,circled capital silk
+Ⓣ,both,circled capital trap
+Ⓤ,both,circled capital urban
+Ⓥ,both,circled capital voice
+Ⓦ,both,circled capital wash
+Ⓧ,both,circled capital plex
+Ⓨ,both,circled capital yank
+Ⓩ,both,circled capital zip
